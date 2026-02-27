@@ -15,7 +15,7 @@ public class AppConfig {
     private String prefix = "";
     private boolean appendMode = false;
     private boolean fullStats = false;
-    private Charset charset = DEFAULT_CHARSET;
+    private final Charset charset = DEFAULT_CHARSET;
     private final List<String> inputFiles = new ArrayList<>();
 
 
@@ -30,14 +30,6 @@ public class AppConfig {
 
     public String getStringsFile() {
         return outputPath + "/" + prefix + STRINGS_FILE;
-    }
-
-    public String getOutputPath() {
-        return outputPath;
-    }
-
-    public String getPrefix() {
-        return prefix;
     }
 
     public boolean isAppendMode() {
@@ -71,9 +63,4 @@ public class AppConfig {
     public void setFullStats(boolean fullStats) {
         this.fullStats = fullStats;
     }
-
-    public void setCharset(Charset charset) {
-        this.charset = charset;
-    }
-
 }

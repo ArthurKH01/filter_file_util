@@ -70,10 +70,6 @@ public class FileWriter implements AutoCloseable {
         }
     }
 
-    public boolean isOpen() {
-        return !writerMap.isEmpty();
-    }
-
     @Override
     public void close() {
         for (Map.Entry<DataType, BufferedWriter> entry : writerMap.entrySet()) {
